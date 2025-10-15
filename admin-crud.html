@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin - Gestión de servicios</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">TecNova - Admin</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="services.html">Servicios</a>
+      <a href="admin-login.html">Salir</a>
+    </nav>
+  </header>
+
+  <main class="admin-main">
+    <h1>CRUD - Servicios</h1>
+
+    <section class="crud">
+      <form id="service-form">
+        <input type="hidden" id="service-id" />
+        <label>Nombre: <input id="s-name" required /></label>
+        <label>Precio: <input id="s-price" type="number" required /></label>
+        <label>Cantidad: <input id="s-qty" type="number" required /></label>
+        <label>En promoción: 
+          <select id="s-promo">
+            <option value="false">No</option>
+            <option value="true">Sí</option>
+          </select>
+        </label>
+        <label>Descripción: <textarea id="s-desc"></textarea></label>
+        <button type="submit">Guardar</button>
+        <button type="button" id="clear-btn">Limpiar</button>
+      </form>
+
+      <h2>Lista actual</h2>
+      <div id="admin-list"></div>
+    </section>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

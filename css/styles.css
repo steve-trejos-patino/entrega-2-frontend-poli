@@ -1,0 +1,184 @@
+:root {
+    --max: 1100px;
+    font-family: Inter, system-ui, Arial, Helvetica, sans-serif
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    color: #111;
+    line-height: 1.4;
+    background: #f6f8fb
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    background: #0b74da;
+    color: white
+}
+
+.nav a {
+    color: white;
+    margin-left: 12px;
+    text-decoration: none
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.2rem
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: var(--max);
+    margin: 24px auto;
+    padding: 12px
+}
+
+.slider {
+    width: 55%;
+    height: 180px;
+    background: #e9f2ff;
+    border-radius: 8px;
+    display: flex;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center
+}
+
+.slide {
+    min-width: 100%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    padding: 12px
+}
+
+.slide.active {
+    display: flex
+}
+
+.company-info {
+    width: 40%
+}
+
+.featured {
+    max-width: var(--max);
+    margin: 20px auto;
+    padding: 12px
+}
+
+.cards {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap
+}
+
+.card {
+    border: 1px solid #ddd;
+    padding: 12px;
+    border-radius: 8px;
+    width: 240px;
+    background: white
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 12px;
+    background: #0b74da;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none
+}
+
+.footer {
+    background: #111;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    margin-top: 24px
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    max-width: var(--max);
+    margin: 20px auto;
+    padding: 12px
+}
+
+.service-item {
+    border: 1px solid #ddd;
+    padding: 12px;
+    border-radius: 8px;
+    background: white
+}
+
+.detail-main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 12px
+}
+
+.detail-card {
+    border: 1px solid #ddd;
+    padding: 16px;
+    border-radius: 8px;
+    background: white
+}
+
+.admin-login {
+    max-width: 360px;
+    margin: 50px auto;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white
+}
+
+.admin-main {
+    max-width: var(--max);
+    margin: 20px auto;
+    padding: 12px
+}
+
+.crud form label {
+    display: block;
+    margin-bottom: 8px
+}
+
+#admin-list {
+    margin-top: 12px
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+    padding: 8px;
+    margin-top: 4px
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    max-width: 100%
+}
+
+h1,
+h2 {
+    margin: 8px 0
+}
